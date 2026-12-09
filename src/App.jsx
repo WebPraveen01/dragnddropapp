@@ -64,7 +64,7 @@ function App() {
         ))}
       </div>
 
-      <p>Tip: Try recording to make 0123456789 or reverse it!.</p>
+      <p>Tip: Try reordering to make 0123456789 or reverse it!</p>
     </div>
   );
 }
