@@ -42,7 +42,7 @@ function App() {
     <div className="container">
       <h1>Drag & Drop Digits</h1>
 
-      <p>Drag the boxes to reorder the digits 0-9.</p>
+      <p>Drag the boxes to reorder the digits 0–9.</p>
 
       <div className="grid">
         {digits.map((digit, index) => (
