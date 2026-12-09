@@ -1,0 +1,60 @@
+
+.container {
+  width: 550px;
+  max-width: calc(100% - 40px);
+  margin: 50px auto;
+  text-align: center;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.digit-box {
+  padding: 25px 10px;
+  background-color: #f1f1f1;
+  border: 2px dotted #9ca3af;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: grab;
+  transition: 0.2s ease;
+  user-select: none;
+}
+
+.digit-box:active {
+  cursor: grabbing;
+}
+
+.digit-box.dragging {
+  opacity: 0.4;
+  background-color: #dbeafe;
+  border: 2px dashed #3b82f6;
+}
+
+.digit-box.drag-over {
+  background-color: #dcfce7;
+  border: 2px dashed #16a34a;
+  transform: scale(1.05);
+}
+
+@media (max-width: 450px) {
+  .container {
+    padding: 15px;
+  }
+
+  .grid {
+    gap: 8px;
+  }
+
+  .digit-box {
+    padding: 20px 5px;
+  }
+}
